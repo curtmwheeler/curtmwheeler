@@ -1,15 +1,19 @@
 # Curt Wheeler
 
-I'm the founder and CEO of [MedifyAI](https://medifyai.com) and a University of Miami student studying data science, artificial intelligence, and mathematics, with minors in Chinese and economics.
+I'm a student at the University of Miami studying data science, AI, and mathematics.
 
-* **Technical interests:** deep learning, computer vision, and backend systems
-* **Outside of tech:** sailing, languages, and economics
+- **Interests:** training base models and learning to write custom kernels for my own models
+- **Outside of tech:** sailing
+
+More at [cmkrw.com](https://cmkrw.com).
 
 ---
 
 # 柯伟伦
 
-我是 [MedifyAI](https://medifyai.com) 的创始人兼 CEO，目前在迈阿密大学学习数据科学、人工智能和数学，辅修中文和经济学。
+我是迈阿密大学的学生，学习数据科学、人工智能和数学。
 
-* **技术兴趣：** 深度学习、计算机视觉和后端系统
-* **技术之外：** 帆船、语言学习和经济学
+- **技术兴趣：** 训练基座模型，并学习为自己的模型编写自定义计算内核
+- **技术之外：** 帆船
+
+更多内容请访问 [cmkrw.com](https://cmkrw.com)。
